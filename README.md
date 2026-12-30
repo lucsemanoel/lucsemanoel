@@ -2,7 +2,7 @@
 
 **Full Stack Developer** · Python · Django · Django REST Framework · PostgreSQL · React Native
 
-I'm a full stack developer from Canguaretama, RN, Brazil. I work from data modeling and REST APIs to the interface, including authentication, role-based access control and production deployment. Technology Degree in Internet Systems from **IFRN** (2026), with extra training in DevOps (Docker, AWS, Terraform and CI/CD).
+I'm a full stack developer from Natal, RN, Brazil. I work from data modeling and REST APIs to the interface, including authentication, role-based access control and production deployment. Technology Degree in Internet Systems from **IFRN** (2026), with extra training in DevOps (Docker, AWS, Terraform and CI/CD).
 
 Currently a freelance full stack developer at **Mac Madeiras**, where I built and maintain **MacNF**, an invoice management system running in production in 3 stores, with 11+ users and 250+ invoices per month.
 
